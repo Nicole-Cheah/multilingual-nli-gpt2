@@ -1,0 +1,60 @@
+{"premise": "A boy 在公园 playing with a red ball.", "hypothesis": "这个男孩 is enjoying outdoor 游戏 with a ball.", "label": "entailment"}
+{"premise": "A woman 在厨房 cooking pasta for dinner.", "hypothesis": "这个女人 is preparing 食物 for the evening meal.", "label": "entailment"}
+{"premise": "Two kids 在草地 running around happily.", "hypothesis": "孩子们 are 有很多 energy while playing outside.", "label": "entailment"}
+{"premise": "A man 在办公室 typing on his laptop.", "hypothesis": "这个男人 is working on his 工作 using a computer.", "label": "entailment"}
+{"premise": "A girl 在客厅 drawing pictures with crayons.", "hypothesis": "这个女孩 is doing some 创意 artwork indoors.", "label": "entailment"}
+{"premise": "A dog 在花园 chasing a small toy.", "hypothesis": "这只狗 is actively 玩耍 in the yard.", "label": "entailment"}
+{"premise": "The teacher 在教室 explaining a math problem.", "hypothesis": "老师 is helping 学生 understand the lesson.", "label": "entailment"}
+{"premise": "A man 在厨房 washing several dirty dishes.", "hypothesis": "这个男人 is cleaning up 晚餐后的 mess.", "label": "entailment"}
+{"premise": "A woman 在河边 jogging slowly.", "hypothesis": "这个女人 is doing 运动 near the water.", "label": "entailment"}
+{"premise": "A boy 在房间 building a LEGO spaceship.", "hypothesis": "这个孩子 is creating 一个玩具 model.", "label": "entailment"}
+{"premise": "Two workers 在路边 fixing a broken pipe.", "hypothesis": "他们 are repairing 基础设施 outside.", "label": "entailment"}
+{"premise": "A cat 在沙发上 stretching in the sunlight.", "hypothesis": "这只猫 is relaxing 在客厅.", "label": "entailment"}
+{"premise": "A chef 在厨房 cutting vegetables for soup.", "hypothesis": "厨师 is preparing 食材 for cooking.", "label": "entailment"}
+{"premise": "A woman 在书店 reading a new novel.", "hypothesis": "她 is checking out 一本 she might buy.", "label": "entailment"}
+{"premise": "A student 在宿舍 reviewing notes for class.", "hypothesis": "这个学生 is studying 今天的 学习内容.", "label": "entailment"}
+{"premise": "An artist 在工作室 painting a large canvas.", "hypothesis": "这位艺术家 is creating 一幅新 artwork.", "label": "entailment"}
+{"premise": "A man 在草地 practicing tai chi.", "hypothesis": "这个男人 is doing 轻松 exercise outdoors.", "label": "entailment"}
+{"premise": "A woman 在车站 waiting for the bus.", "hypothesis": "她 is on her way 去 another place.", "label": "entailment"}
+{"premise": "A child 在公园 feeding birds near the lake.", "hypothesis": "这个孩子 is interacting with 动物 outside.", "label": "entailment"}
+{"premise": "A musician 在街上 playing guitar for people.", "hypothesis": "这位音乐家 is performing 给路人.", "label": "entailment"}
+{"premise": "A boy 在公园 kicking a soccer ball.", "hypothesis": "这个男孩 is sitting 静静地 inside reading a book.", "label": "contradiction"}
+{"premise": "A woman 在厨房 frying eggs.", "hypothesis": "这个女人 is not doing 任何 cooking right now.", "label": "contradiction"}
+{"premise": "A man 在办公室 writing emails.", "hypothesis": "这个男人 is completely offline 没有 using any computer.", "label": "contradiction"}
+{"premise": "A girl 在客厅 watching cartoons.", "hypothesis": "这个女孩 is outside 在操场 running around.", "label": "contradiction"}
+{"premise": "A dog 在院子 digging in the dirt.", "hypothesis": "这只狗 is calmly sleeping 在沙发上.", "label": "contradiction"}
+{"premise": "A student 在图书馆 studying physics.", "hypothesis": "这个学生 is not studying 他 is 玩游戏 on his phone.", "label": "contradiction"}
+{"premise": "Two kids 在湖边 feeding ducks.", "hypothesis": "These kids are nowhere near 湖 they are 在商场 shopping.", "label": "contradiction"}
+{"premise": "A chef 在厨房 preparing noodles.", "hypothesis": "这个厨师 hasn't cooked 任何东西 today.", "label": "contradiction"}
+{"premise": "A man 在草地 exercising with dumbbells.", "hypothesis": "这个男人 is lying 在床上 resting all day.", "label": "contradiction"}
+{"premise": "A woman 在公交车上 looking out the window.", "hypothesis": "这个女人 is driving her 私家车 alone.", "label": "contradiction"}
+{"premise": "A teacher 在教室帮助学生 with homework.", "hypothesis": "这位老师 is not interacting with 任何学生 today.", "label": "contradiction"}
+{"premise": "A boy 在泳池 swimming laps.", "hypothesis": "这个男孩 is fully dry 在房间玩电脑.", "label": "contradiction"}
+{"premise": "A girl 在厨房 chopping vegetables.", "hypothesis": "这个女孩 is reading quietly 在图书馆.", "label": "contradiction"}
+{"premise": "A man 在街上 repairing a bicycle.", "hypothesis": "这个男人 has no 工具 and is not touching any bike.", "label": "contradiction"}
+{"premise": "A woman 在咖啡店 drinking latte.", "hypothesis": "她 is avoiding all 咖啡因 today.", "label": "contradiction"}
+{"premise": "A worker 在工地 lifting heavy boxes.", "hypothesis": "这个工人 is resting 在家 all morning.", "label": "contradiction"}
+{"premise": "A cat 在窗边 watching birds outside.", "hypothesis": "这只猫 cannot see 外面 because it is 在地下室.", "label": "contradiction"}
+{"premise": "A man 在海边 jogging.", "hypothesis": "这个男人 is nowhere near 海 he is 在城市办公室.", "label": "contradiction"}
+{"premise": "A woman 在书店 selecting new books.", "hypothesis": "她 says she 没有 read 或买 any books today.", "label": "contradiction"}
+{"premise": "A kid 在公园 sliding down the slide.", "hypothesis": "这个孩子 hasn't gone outside 一整天.", "label": "contradiction"}
+{"premise": "A boy 在路边 drawing chalk shapes.", "hypothesis": "这个男孩 likes 吃巧克力 after school.", "label": "neutral"}
+{"premise": "A woman 在办公室 sorting papers.", "hypothesis": "她 used to live 在上海 many years ago.", "label": "neutral"}
+{"premise": "A man 在厨房 cleaning the counter.", "hypothesis": "这个男人 plans to travel 去Japan next year.", "label": "neutral"}
+{"premise": "A girl 在花园 watering plants.", "hypothesis": "她's learning how to play 吉他 this month.", "label": "neutral"}
+{"premise": "A student 在教室 listening to a lecture.", "hypothesis": "这个学生 has two older siblings 在台湾.", "label": "neutral"}
+{"premise": "A dog 在客厅 chewing a toy.", "hypothesis": "这只狗 often barks 在晚上的时候.", "label": "neutral"}
+{"premise": "Two kids 在树下 reading comics.", "hypothesis": "他们 prefer playing 电子游戏 at home.", "label": "neutral"}
+{"premise": "A chef 在餐厅 preparing meals.", "hypothesis": "这位厨师 likes watching 英超足球.", "label": "neutral"}
+{"premise": "A man 在火车上 checking his phone.", "hypothesis": "这个男人 bought a new 手机 case yesterday.", "label": "neutral"}
+{"premise": "A woman 在街上 walking her dog.", "hypothesis": "她 is planning to 打扫 her house later.", "label": "neutral"}
+{"premise": "A teacher 在办公室 grading papers.", "hypothesis": "这位老师 enjoys painting 中国水墨画.", "label": "neutral"}
+{"premise": "A boy 在图书馆 browsing magazines.", "hypothesis": "这个男孩 usually sleeps 很晚 on weekends.", "label": "neutral"}
+{"premise": "A girl 在乐器店 trying a violin.", "hypothesis": "她 speaks both English 和日文.", "label": "neutral"}
+{"premise": "A man 在公交车 waiting to get off.", "hypothesis": "这个男人 owns a small 餐馆 downtown.", "label": "neutral"}
+{"premise": "A woman 在市场 buying fruit.", "hypothesis": "她 sometimes teaches yoga 在晚上.", "label": "neutral"}
+{"premise": "A kid 在操场 climbing a rope.", "hypothesis": "这个孩子 hates spicy 中国菜.", "label": "neutral"}
+{"premise": "A cat 在地毯上 rolling around.", "hypothesis": "这只猫 likes to hide 在沙发下面.", "label": "neutral"}
+{"premise": "A worker 在停车场 directing cars.", "hypothesis": "这位工人 owns a motorcycle 在家里.", "label": "neutral"}
+{"premise": "A student 在校园里 eating lunch.", "hypothesis": "这个学生 plans to learn Python 和数据分析.", "label": "neutral"}
+{"premise": "A musician 在地铁站 performing softly.", "hypothesis": "这位音乐家 has a studio 在北京.", "label": "neutral"}
